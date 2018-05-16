@@ -106,6 +106,8 @@ Last thing after you have edited both files is to just restart your masternode:
 ```
 ### 10) Install Sentinel
 Sentinel is a watchdog script based on python which **is required** and keeps your masternode health. Sentinel for a SCRIBE Masternode can be found here: https://github.com/scribenetwork/sentinel
+##### Important note:
+Please, don't forget to specify proper path to scribe.conf in sentinel.conf!
 
 ### 11) Verify masternode is running
 To verify that your masternode is started issue the following command. After a fresh startup it can take ~5 minutes until masternode is sycned and started.
